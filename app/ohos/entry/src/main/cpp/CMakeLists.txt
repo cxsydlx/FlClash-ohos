@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.5)
+project(concord_host)
+add_library(concord_host SHARED host.cpp)
+target_compile_features(concord_host PRIVATE cxx_std_17)
+target_link_libraries(concord_host PRIVATE libace_napi.z.so dl)

@@ -1,0 +1,48 @@
+# Local build artifacts, caches and IDE state
+/app/.dart_tool/
+/app/.idea/
+/app/.flutter-plugins-dependencies
+/app/.pub/
+/app/build/
+/app/*.iml
+/app/ohos/.hvigor/
+/app/ohos/.idea/
+/app/ohos/build/
+/app/ohos/entry/build/
+/app/ohos/entry/.cxx/
+/app/ohos/node_modules/
+/app/ohos/oh_modules/
+/app/ohos/local.properties
+/app/ohos/oh-package-lock.json5
+/app/ohos/package.json
+/app/ohos/package-lock.json
+/app/ohos/entry/src/main/resources/rawfile/flutter_assets/
+/app/ohos/entry/libs/**/libapp.so
+/app/ohos/entry/libs/**/libflutter.so
+/app/ohos/entry/libs/**/libvmservice_snapshot.so
+/app/ohos/entry/libs/**/libconcord.so
+
+# Signing material and machine-specific project configuration
+/key/
+/app/ohos/.sign/
+/app/ohos/build-profile.json5
+*.bak
+*.release-backup
+*.p12
+*.p7b
+*.cer
+*.csr
+*.jks
+*.keystore
+
+# Logs, crash dumps and packaged output
+*.log
+*.dmp
+/dist/
+/concord-ohos-dist/
+
+# Local reference copies and the separately versioned kernel checkout
+/内核参考/
+/ui参考/
+/concord/
+/third_party/sqlite/sqlite3.o
